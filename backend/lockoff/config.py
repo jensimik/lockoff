@@ -64,7 +64,7 @@ class Settings(BaseSettings):
         "/secret/google-service-account.json"
     )
     google_issuer_id: str = ""
-    current_season: int = 2026
+    current_season: int = 2027
     tz: tzfile = gettz("Europe/Copenhagen")
     reader_token: str = ""
     ext_dayticket_token: str = ""

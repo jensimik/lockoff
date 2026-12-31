@@ -30,14 +30,14 @@ KM_MEMBER_TYPES = {
 }
 
 KM_LISTS = {
-    117: TokenType.NORMAL,  # normal
-    118: TokenType.NORMAL,  # landshold
-    158: TokenType.BØRNE_HOLD,
-    156: TokenType.BØRNE_HOLD,
-    154: TokenType.BØRNE_HOLD,
-    151: TokenType.BØRNE_HOLD,
-    128: TokenType.OFFPEAK,
-    152: TokenType.JUNIOR_HOLD,
+    134: TokenType.NORMAL,  # normal
+    166: TokenType.NORMAL,  # landshold
+    139: TokenType.BØRNE_HOLD,
+    161: TokenType.BØRNE_HOLD,
+    163: TokenType.BØRNE_HOLD,
+    165: TokenType.BØRNE_HOLD,
+    147: TokenType.OFFPEAK,
+    141: TokenType.JUNIOR_HOLD,
     #    130: TokenType.JUNIOR_HOLD,
     #    104: TokenType.JUNIOR_HOLD,
 }
@@ -125,7 +125,8 @@ class KMClient:
                 # hold = [int(i) for i in row["Hold"].split(", ") if i]
                 # lowest_hold_number = min(hold) if hold else -1
                 # member_type = KM_MEMBER_TYPES.get(lowest_hold_number)
-                name = row["Fornavn"].capitalize() + " " + row["Efternavn"].capitalize()
+                # name = row["Fornavn"].capitalize() + " " + row["Efternavn"].capitalize()
+                name = row["Navn"].capitalize()
                 email = row["E-mail"].lower()
                 mobile = row["Mobil"]
                 if member_type:
