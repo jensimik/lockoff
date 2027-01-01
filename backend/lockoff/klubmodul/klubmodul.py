@@ -126,7 +126,7 @@ class KMClient:
                 # lowest_hold_number = min(hold) if hold else -1
                 # member_type = KM_MEMBER_TYPES.get(lowest_hold_number)
                 # name = row["Fornavn"].capitalize() + " " + row["Efternavn"].capitalize()
-                name = row["Navn"].capitalize()
+                name = row["Navn"].strip()
                 email = row["E-mail"].lower()
                 mobile = row["Mobil"]
                 if member_type:
